@@ -8,7 +8,7 @@ As a result, it was decided not to proceed further as this becoming an official 
 The project is being released on an as is basis. And may not get much further development.
 
 ---
-Full project source download: https://drive.google.com/drive/folders/1lEvEv-_-UimrobPbGriPHO00TabX6oAh?usp=drive_link
+Full project source download: https://drive.google.com/file/d/1_ZLrwlTil7RhpRJFTRoKyV7CDXnQ9a5k/view?usp=sharing
 
 Playable prototype release build for Windows: https://drive.google.com/file/d/0B4f35v_35BcReUxweEJHSlpfdEU/view?usp=sharing&resourcekey=0-cTVRj6lILyFNdlfB5sMxOA
 
